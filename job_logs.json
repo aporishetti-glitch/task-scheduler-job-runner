@@ -1,0 +1,72 @@
+[
+  {
+    "job": "Hello",
+    "time": "2026-11-30 21:04:05",
+    "status": "SUCCESS"
+  },
+  {
+    "job": "Hello",
+    "time": "2026-11-30 21:04:07",
+    "status": "SUCCESS"
+  },
+  {
+    "job": "Backup",
+    "time": "2026-11-30 21:04:08",
+    "status": "SUCCESS"
+  },
+  {
+    "job": "Hello",
+    "time": "2026-11-30 21:04:09",
+    "status": "SUCCESS"
+  },
+  {
+    "job": "BadJob",
+    "time": "2026-11-30 21:04:10",
+    "status": "FAILED: Something went wrong"
+  },
+  {
+    "job": "Hello",
+    "time": "2026-11-30 21:04:11",
+    "status": "SUCCESS"
+  },
+  {
+    "job": "Hello",
+    "time": "2026-11-30 21:04:13",
+    "status": "SUCCESS"
+  },
+  {
+    "job": "Backup",
+    "time": "2026-11-30 21:04:13",
+    "status": "SUCCESS"
+  },
+  {
+    "job": "Hello",
+    "time": "2026-11-30 21:04:15",
+    "status": "SUCCESS"
+  },
+  {
+    "job": "BadJob",
+    "time": "2026-11-30 21:04:17",
+    "status": "FAILED: Something went wrong"
+  },
+  {
+    "job": "Hello",
+    "time": "2026-11-30 21:04:17",
+    "status": "SUCCESS"
+  },
+  {
+    "job": "Backup",
+    "time": "2026-11-30 21:04:18",
+    "status": "SUCCESS"
+  },
+  {
+    "job": "Backup",
+    "time": "2026-11-30 21:04:23",
+    "status": "SUCCESS"
+  },
+  {
+    "job": "BadJob",
+    "time": "2026-11-30 21:04:24",
+    "status": "FAILED: Something went wrong"
+  }
+]
